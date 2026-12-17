@@ -1,0 +1,8 @@
+# mana-key-shaper/minimal-http-proxy
+*.tar.gz
+.env
+.cache/
+dist/
+.env.local
+.direnv/
+.vscode/
